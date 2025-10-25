@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-parchment-50: #fbf7e4;
+    --color-parchment-100: #f8f0ce;
+    --color-parchment-200: #f3e5ab;
+    --color-parchment-300: #efdc8f;
+    --color-parchment-400: #ead16c;
+    --color-parchment-500: #e0bd29;
+    --color-parchment-600: #8b7250;
+    --color-parchment-700: #68553c;
+    --color-parchment-800: #544531;
+    --color-parchment-900: #3d3223;
+    --color-parchment-950: #1f1a04;
+
+
+}
+
+
+html, body {
+  overflow-x: hidden !important;
+  width: 100% !important;
+  font-family: "Roboto Slab", sans-serif;
+}
+
+body {
+  position: relative;
+  min-height: 100vh;
+}
+
+/* img, video, iframe, canvas {
+  max-width: 100%;
+  height: auto;
+} */
+
+.react-pdf__Page__canvas {
+    margin: 0 auto;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.react-pdf__Page {
+    min-width: auto !important;
+    min-height: auto !important;
+}
+
+.react-pdf__Page__textContent {
+    display: none !important;    
+}
+
+.react-pdf__Page__annotations {
+    display: none !important;
+}

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /book
+
+
+Sitemap: https://ai-pdf-app.com/sitemap.xml
